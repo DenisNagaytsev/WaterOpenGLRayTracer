@@ -1,0 +1,14 @@
+.vs/
+*.sln
+*.user
+*.suo
+*.pdb
+*.ilk
+*.obj
+*.tlog
+*.log
+x64/
+Debug/
+Release/
+*.exe
+*.out
